@@ -24,6 +24,8 @@ The [deployed website](https://chemistry-atlas-delta.vercel.app/?lang=en) includ
 
 In the local Django prototype, farmers can find matching trips, request space, and see whether a driver accepted. Driver acceptance reserves capacity and updates what other farmers can find. The local booking flow also supports cancellation with capacity release, driver-recorded collection, sender-confirmed delivery, and a history of status changes. The [downloadable offline demo](https://github.com/MaahnoorRajan/fasal-ki-raah/blob/main/Open%20Fasal%20Ki%20Raah.html) uses fictional trips and rates; reservations are for the local demo.
 
+The price-reference page includes 681 public observations from Kaggle and the World Bank, with dates, price types, original units and filters. The project includes a deployment package using Waitress and WhiteNoise, with database backups and a readiness endpoint. Public hosting is still pending.
+
 I'm using this project to practise modelling real workflows, validating forms, working with SQLite, and writing tests for matching and permissions.
 
 I'm interested in software development and data analysis internships. This profile is a record of what I'm building and learning.
