@@ -1,46 +1,43 @@
-# Hi, I'm Maahnoor Rajan
+# 👋 Hi, I'm Maahnoor Rajan
 
-I'm a second-year Computer Science student at the University of Central Asia. I build practical web applications and learn by taking projects from an idea through development, testing, and deployment. I'm interested in software development and data analysis internships.
+**Computer Science student at the University of Central Asia · Web development · Python**
 
-## Main project — Fasal Ki Raah (فصل کی راہ)
+I’m a second-year CS student building practical applications for agriculture, education, and everyday services. I enjoy turning an idea into a usable interface, working through the backend logic, and learning how to test and deploy the result.
 
-Fasal Ki Raah is a farm-to-market transport prototype for smallholder farmers in Sindh and Punjab, Pakistan. It helps farmers find spare vehicle capacity, compare shared freight with hiring a whole vehicle, and estimate sale proceeds after transport costs, fees, and unsold produce.
+My main project is **Fasal Ki Raah**, a shared transport planner for smallholder farmers in Sindh and Punjab, Pakistan. I’m interested in software development and data analysis internships where I can contribute, learn from a team, and strengthen my engineering skills.
 
-The project includes shipment matching, booking and delivery workflows, a guided demo, and a market-offer comparison tool with historical public price data. Demo journeys and rates are fictional.
+## 💻 Skills and interests
 
-Built with **Python, Django, and PostgreSQL**, and deployed on **Vercel**. I'm using it to practise database design, form validation, permissions, testing, and deployment.
+My projects give me hands-on practice with responsive interfaces, relational databases, authentication, permissions, and application workflows. I’m developing my understanding of object-oriented programming, software testing, and using public data to support useful decisions.
 
-[Visit Fasal Ki Raah](https://fasal-ki-raah.vercel.app/) · [View source](https://github.com/MaahnoorRajan/fasal-ki-raah)
+| Area | Technologies I use |
+| --- | --- |
+| Languages | Python · JavaScript · PHP · Java |
+| Web development | Django · Node.js · HTML · CSS |
+| Databases | PostgreSQL · MySQL · SQLite · Supabase |
+| Development and deployment | Git · GitHub · Vercel |
 
-## Other projects
+## 🌱 Projects
 
-### Chemistry Atlas
+| Project | Purpose and features | Technologies | Explore |
+| --- | --- | --- | --- |
+| **Fasal Ki Raah — main project** | Farm-to-market transport planning for smallholder farmers. Match shipments with spare vehicle space, compare freight options, estimate sale proceeds, and explore booking workflows through a guided demo. | Python · Django · PostgreSQL · Vercel | [Website](https://fasal-ki-raah.vercel.app/) · [Source](https://github.com/MaahnoorRajan/fasal-ki-raah) |
+| **Chemistry Atlas** | Chemistry learning in Kyrgyz, Russian, and English. Includes lessons, experiment guides, quizzes, saved notebooks, and teacher/student workflows. | JavaScript · Node.js · Supabase · PostgreSQL · Vercel | [Website](https://chemistry-atlas-delta.vercel.app/?lang=en) · [Source](https://github.com/MaahnoorRajan/chemistry-atlas) |
+| **Coffee Corner** | Café ordering, drink customisation, table reservations, and event bookings. Includes a staff desk for orders, bookings, and menu management. Built for Web and Internet Technologies coursework. | PHP · MySQL · HTML · CSS | [Source and setup](https://github.com/MaahnoorRajan/CoffeeCorner) |
+| **Naryn Bus Tracker** | A project focused on bus tracking in Naryn. Further implementation details and a public link will be added when available. | Details to be added | — |
 
-A chemistry learning application in Kyrgyz, Russian, and English, with teacher and student demos, video lessons, experiment guides, quizzes, and saved notebooks. Teachers can assign work and review student progress.
+Fasal Ki Raah is a deployed prototype with fictional demo journeys and rates. Chemistry Atlas includes demonstration workflows, and its chemistry content and translations need educator review before formal classroom use.
 
-**JavaScript · Node.js · Supabase · PostgreSQL · Vercel**
+## 🔎 Current learning focus
 
-Chemistry content and translations still need educator review before formal classroom adoption.
+- Designing database models and reliable booking workflows.
+- Testing validation, permissions, and capacity limits.
+- Making websites easier to use on mobile devices.
+- Connecting public datasets to practical comparisons.
+- Taking projects from local development to deployment.
 
-[Live website](https://chemistry-atlas-delta.vercel.app/?lang=en) · [Source](https://github.com/MaahnoorRajan/chemistry-atlas)
+## 🤝 Connect
 
-### Coffee Corner
+I’m open to software development and data analysis internship opportunities, student collaborations, and constructive feedback on my projects.
 
-A café application built for my Web and Internet Technologies coursework at UCA Naryn. Customers can browse and customise drinks, place pickup orders, reserve tables, and book events. A staff desk manages orders, bookings, and the menu.
-
-**PHP · MySQL · HTML · CSS**
-
-[Source and setup](https://github.com/MaahnoorRajan/CoffeeCorner)
-
-### Naryn Bus Tracker
-
-A project focused on bus tracking in Naryn. Project details and a public repository link will be added here when available.
-
-## What I'm learning
-
-- Building useful interfaces and reliable backend workflows.
-- Designing relational databases and checking permissions.
-- Testing applications and deploying them for others to try.
-- Turning public data into practical comparisons for users.
-
-This profile documents my projects and learning as a CS student.
+[Explore my repositories](https://github.com/MaahnoorRajan?tab=repositories)
