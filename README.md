@@ -1,43 +1,41 @@
-# 👋 Hi, I'm Maahnoor Rajan
+# Maahnoor Rajan
 
-**Computer Science student at the University of Central Asia · Web development · Python**
+I’m a Computer Science undergraduate at the University of Central Asia in Naryn. I build web applications for agriculture, education, and local services, with a focus on responsive interfaces, relational data, and testing. I’m interested in software development and data analysis internships.
 
-I’m a second-year CS student building practical applications for agriculture, education, and everyday services. I enjoy turning an idea into a usable interface, working through the backend logic, and learning how to test and deploy the result.
+## Selected projects
 
-My main project is **Fasal Ki Raah**, a shared transport planner for smallholder farmers in Sindh and Punjab, Pakistan. I’m interested in software development and data analysis internships where I can contribute, learn from a team, and strengthen my engineering skills.
+### Fasal Ki Raah
 
-## 💻 Skills and interests
+I built and deployed a farm-to-market transport prototype for smallholder farmers in Pakistan. The planner matches shipments with spare vehicle capacity by route, weight, and deadline, compares freight costs and estimated proceeds, and demonstrates the booking process from request through delivery. The price reference organizes 681 public observations by crop, market, source, and unit. Recent updates include a guided visitor walkthrough, a buyer-offer calculator, and batched PostgreSQL price imports. The demo uses fictional shipments and rates.
 
-My projects give me hands-on practice with responsive interfaces, relational databases, authentication, permissions, and application workflows. I’m developing my understanding of object-oriented programming, software testing, and using public data to support useful decisions.
+Python, Django, PostgreSQL, Vercel  
+[Website](https://fasal-ki-raah.vercel.app/) · [Source code](https://github.com/MaahnoorRajan/fasal-ki-raah)
 
-| Area | Technologies I use |
-| --- | --- |
-| Languages | Python · JavaScript · PHP · Java |
-| Web development | Django · Node.js · HTML · CSS |
-| Databases | PostgreSQL · MySQL · SQLite · Supabase |
-| Development and deployment | Git · GitHub · Vercel |
+### Chemistry Atlas
 
-## 🌱 Projects
+I built a chemistry learning prototype for teachers and students in Kyrgyzstan. It brings together 18 video lessons across nine topics in Kyrgyz, Russian, and English, with experiment guides, observation notebooks, quizzes, and separate teacher and student demos. Lesson content and translations are pending educator review.
 
-| Project | Purpose and features | Technologies | Explore |
-| --- | --- | --- | --- |
-| **Fasal Ki Raah — main project** | Farm-to-market transport planning for smallholder farmers. Match shipments with spare vehicle space, compare freight options, estimate sale proceeds, and explore booking workflows through a guided demo. | Python · Django · PostgreSQL · Vercel | [Website](https://fasal-ki-raah.vercel.app/) · [Source](https://github.com/MaahnoorRajan/fasal-ki-raah) |
-| **Chemistry Atlas** | Chemistry learning in Kyrgyz, Russian, and English. Includes lessons, experiment guides, quizzes, saved notebooks, and teacher/student workflows. | JavaScript · Node.js · Supabase · PostgreSQL · Vercel | [Website](https://chemistry-atlas-delta.vercel.app/?lang=en) · [Source](https://github.com/MaahnoorRajan/chemistry-atlas) |
-| **Coffee Corner** | Café ordering, drink customisation, table reservations, and event bookings. Includes a staff desk for orders, bookings, and menu management. Built for Web and Internet Technologies coursework. | PHP · MySQL · HTML · CSS | [Source and setup](https://github.com/MaahnoorRajan/CoffeeCorner) |
-| **Naryn Bus Tracker** | A project focused on bus tracking in Naryn. Further implementation details and a public link will be added when available. | Details to be added | — |
+JavaScript, Node.js, Supabase, PostgreSQL, Vercel  
+[Website](https://chemistry-atlas-delta.vercel.app/?lang=en) · [Source code](https://github.com/MaahnoorRajan/chemistry-atlas)
 
-Fasal Ki Raah is a deployed prototype with fictional demo journeys and rates. Chemistry Atlas includes demonstration workflows, and its chemistry content and translations need educator review before formal classroom use.
+### Coffee Corner
 
-## 🔎 Current learning focus
+I co-developed a deployed café application for our Web and Internet Technologies course at UCA. Customers can customize drinks, schedule pickups, earn and redeem loyalty rewards, and reserve tables or event seats. Staff manage the order queue, bookings, catalogue, and events. The project includes a shared MariaDB database, database-backed sessions, responsive layouts, and automated customer and staff workflow tests.
 
-- Designing database models and reliable booking workflows.
-- Testing validation, permissions, and capacity limits.
-- Making websites easier to use on mobile devices.
-- Connecting public datasets to practical comparisons.
-- Taking projects from local development to deployment.
+PHP, JavaScript, MariaDB, GitHub Actions, Vercel  
+[Website](https://coffee-corner-uca.vercel.app/) · [Source code](https://github.com/MaahnoorRajan/CoffeeCorner)
 
-## 🤝 Connect
+### Naryn Bus Tracker
 
-I’m open to software development and data analysis internship opportunities, student collaborations, and constructive feedback on my projects.
+I led interface design on a three-person team and built the passenger map, driver GPS-sharing page, and visual editor for drawing routes and ordering stops. The application supports simulated and driver-reported positions, bus headings, and estimated arrivals. The team uses pull-request reviews and GitHub Actions to check changes.
 
-[Explore my repositories](https://github.com/MaahnoorRajan?tab=repositories)
+Python, Django, JavaScript, GitHub Actions  
+[Team repository](https://github.com/zhanbol1/bustracker)
+
+## Technical skills
+
+- **Languages:** Python, JavaScript, PHP, Java, SQL, HTML, CSS
+- **Frameworks and databases:** Django, Node.js, PostgreSQL, MariaDB, MySQL, SQLite, Supabase
+- **Development and deployment:** Git, GitHub Actions, Vercel
+
+[LinkedIn](https://www.linkedin.com/in/maahnoor-rajan-82407a391/) · [All repositories](https://github.com/MaahnoorRajan?tab=repositories)
